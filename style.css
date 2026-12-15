@@ -199,8 +199,7 @@ main.wrap { padding-top: 40px; }
 .nav a:hover { color: var(--text); }
 .nav a[aria-current="page"] { color: var(--accent); }
 
-/* The App Store pill. Until the app is listed it's a quiet outline; made a link to
-   the listing, it fills with bronze. */
+/* The App Store pill. As a link to the listing (a.store), it fills with bronze. */
 .store {
   display: inline-flex;
   align-items: center;
